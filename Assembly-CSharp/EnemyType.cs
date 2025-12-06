@@ -1,0 +1,26 @@
+﻿using System;
+
+// Token: 0x020009FC RID: 2556
+public enum EnemyType
+{
+	// Token: 0x04003B44 RID: 15172
+	NONE = -1,
+	// Token: 0x04003B45 RID: 15173
+	WALKER,
+	// Token: 0x04003B46 RID: 15174
+	SHOOTER,
+	// Token: 0x04003B47 RID: 15175
+	SPIKY,
+	// Token: 0x04003B48 RID: 15176
+	CHAINED,
+	// Token: 0x04003B49 RID: 15177
+	FLYER,
+	// Token: 0x04003B4A RID: 15178
+	BOMBER,
+	// Token: 0x04003B4B RID: 15179
+	KAMIKAZE,
+	// Token: 0x04003B4C RID: 15180
+	KICKING_BOMB,
+	// Token: 0x04003B4D RID: 15181
+	FROG
+}

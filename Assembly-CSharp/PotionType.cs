@@ -1,0 +1,14 @@
+﻿using System;
+
+// Token: 0x02000B57 RID: 2903
+public enum PotionType
+{
+	// Token: 0x04004924 RID: 18724
+	NONE = -1,
+	// Token: 0x04004925 RID: 18725
+	LOW_EXPERIENCE,
+	// Token: 0x04004926 RID: 18726
+	MEDIUM_EXPERIENCE,
+	// Token: 0x04004927 RID: 18727
+	HIGH_EXPERIENCE
+}

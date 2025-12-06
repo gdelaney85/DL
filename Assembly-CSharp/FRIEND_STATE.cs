@@ -1,0 +1,12 @@
+﻿using System;
+
+// Token: 0x02000AFD RID: 2813
+public enum FRIEND_STATE
+{
+	// Token: 0x040043D4 RID: 17364
+	CONNECTED,
+	// Token: 0x040043D5 RID: 17365
+	DISCONNECTED,
+	// Token: 0x040043D6 RID: 17366
+	COUNT
+}

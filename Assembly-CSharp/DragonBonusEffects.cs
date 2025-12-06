@@ -1,0 +1,22 @@
+﻿using System;
+
+// Token: 0x02000B04 RID: 2820
+public enum DragonBonusEffects
+{
+	// Token: 0x040043ED RID: 17389
+	NONE,
+	// Token: 0x040043EE RID: 17390
+	GOLD,
+	// Token: 0x040043EF RID: 17391
+	ATTACK_NUMBER,
+	// Token: 0x040043F0 RID: 17392
+	BOOSTER_DURATION,
+	// Token: 0x040043F1 RID: 17393
+	SPEED,
+	// Token: 0x040043F2 RID: 17394
+	JUMP,
+	// Token: 0x040043F3 RID: 17395
+	SHIELD,
+	// Token: 0x040043F4 RID: 17396
+	INITIAL_ATTACK
+}

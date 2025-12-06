@@ -1,0 +1,18 @@
+﻿using System;
+
+// Token: 0x02000B46 RID: 2886
+public enum TypeTournamentGoal
+{
+	// Token: 0x04004733 RID: 18227
+	SCORE_POINTS,
+	// Token: 0x04004734 RID: 18228
+	WIN_RACES,
+	// Token: 0x04004735 RID: 18229
+	WIN_RACES_ROW,
+	// Token: 0x04004736 RID: 18230
+	USE_BOOSTER,
+	// Token: 0x04004737 RID: 18231
+	USE_SPEC_BOOSTER,
+	// Token: 0x04004738 RID: 18232
+	COUNT
+}

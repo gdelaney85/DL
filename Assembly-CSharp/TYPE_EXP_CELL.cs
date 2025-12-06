@@ -1,0 +1,20 @@
+﻿using System;
+
+// Token: 0x02000A65 RID: 2661
+public enum TYPE_EXP_CELL
+{
+	// Token: 0x04003DBE RID: 15806
+	COIN,
+	// Token: 0x04003DBF RID: 15807
+	CRYSTALS,
+	// Token: 0x04003DC0 RID: 15808
+	ENEMIES,
+	// Token: 0x04003DC1 RID: 15809
+	BOX,
+	// Token: 0x04003DC2 RID: 15810
+	BOOSTER,
+	// Token: 0x04003DC3 RID: 15811
+	BOSS,
+	// Token: 0x04003DC4 RID: 15812
+	TOTAL
+}

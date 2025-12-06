@@ -1,0 +1,14 @@
+﻿using System;
+
+// Token: 0x020008F5 RID: 2293
+public enum CameraTeleportEffect
+{
+	// Token: 0x04003377 RID: 13175
+	SHOW_DIRECTLY,
+	// Token: 0x04003378 RID: 13176
+	SHOW_DIRECTLY_WITH_EFFECT,
+	// Token: 0x04003379 RID: 13177
+	SHOW_TIMED,
+	// Token: 0x0400337A RID: 13178
+	SHOW_TIMED_WITH_EFFECT
+}

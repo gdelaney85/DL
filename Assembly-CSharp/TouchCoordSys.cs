@@ -1,0 +1,22 @@
+﻿using System;
+
+// Token: 0x0200001E RID: 30
+public enum TouchCoordSys
+{
+	// Token: 0x040001BF RID: 447
+	SCREEN_PX,
+	// Token: 0x040001C0 RID: 448
+	SCREEN_NORMALIZED,
+	// Token: 0x040001C1 RID: 449
+	SCREEN_CM,
+	// Token: 0x040001C2 RID: 450
+	SCREEN_INCH,
+	// Token: 0x040001C3 RID: 451
+	LOCAL_PX,
+	// Token: 0x040001C4 RID: 452
+	LOCAL_NORMALIZED,
+	// Token: 0x040001C5 RID: 453
+	LOCAL_CM,
+	// Token: 0x040001C6 RID: 454
+	LOCAL_INCH
+}

@@ -1,0 +1,24 @@
+﻿using System;
+
+// Token: 0x02000C16 RID: 3094
+public enum NetworkBoosterType
+{
+	// Token: 0x04004D60 RID: 19808
+	NONE = -1,
+	// Token: 0x04004D61 RID: 19809
+	MISSILE,
+	// Token: 0x04004D62 RID: 19810
+	STORM,
+	// Token: 0x04004D63 RID: 19811
+	TELEPORT,
+	// Token: 0x04004D64 RID: 19812
+	TURBO,
+	// Token: 0x04004D65 RID: 19813
+	SHIELD,
+	// Token: 0x04004D66 RID: 19814
+	BOMB,
+	// Token: 0x04004D67 RID: 19815
+	SPIKEBALL,
+	// Token: 0x04004D68 RID: 19816
+	COUNT
+}

@@ -1,0 +1,28 @@
+﻿using System;
+
+// Token: 0x02000C04 RID: 3076
+public class NetworkEvents
+{
+	// Token: 0x02000C05 RID: 3077
+	public enum ENetCode : byte
+	{
+		// Token: 0x04004CC9 RID: 19657
+		ROOM_INFO = 1,
+		// Token: 0x04004CCA RID: 19658
+		DRAGONS_SET,
+		// Token: 0x04004CCB RID: 19659
+		ENTER_NETWORK_LOBBY,
+		// Token: 0x04004CCC RID: 19660
+		DATA_PREPARE_TO_START = 10,
+		// Token: 0x04004CCD RID: 19661
+		DATA_ENTER_GOALZONE,
+		// Token: 0x04004CCE RID: 19662
+		DATA_RACE_FINISHED,
+		// Token: 0x04004CCF RID: 19663
+		DATA_UPDATE_FINAL_RANK,
+		// Token: 0x04004CD0 RID: 19664
+		DATA_START_PODIUM,
+		// Token: 0x04004CD1 RID: 19665
+		DATA_GET_GEM
+	}
+}
